@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://muhammadyousaf.online/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/myy-x.webp</image:loc><image:title>MYY-X project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/myy-bgremover.webp</image:loc><image:title>MYY--image-background-remover project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/pdf-editor.webp</image:loc><image:title>django-pdf-editor project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/myy-resume.webp</image:loc><image:title>MYY-online-resume-creator project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/scan-todo.webp</image:loc><image:title>face-recognition-todo project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/myy-shop-django.webp</image:loc><image:title>django-ecommerce-store project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/myy-shop-flask.webp</image:loc><image:title>flask-ecommerce-store project cover</image:title></image:image>
+    <image:image><image:loc>https://muhammadyousaf.online/projects/myychat.webp</image:loc><image:title>MYYchat project cover</image:title></image:image>
+  </url>
+</urlset>
